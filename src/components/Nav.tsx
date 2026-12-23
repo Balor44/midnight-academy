@@ -10,6 +10,8 @@ const links = [
   { href: "/glossary", label: "Glossary" },
   { href: "/faq", label: "FAQ" },
   { href: "/videos", label: "Videos" },
+  { href: "/events", label: "Events" },
+  { href: "/partner", label: "Partner" },
   { href: "/about", label: "About" },
 ];
 
@@ -24,7 +26,7 @@ export default function Nav() {
           Midnight Academy
         </Link>
 
-        <nav className="hidden sm:flex gap-8 font-mono text-sm text-[var(--color-muted)]">
+        <nav className="hidden lg:flex gap-8 font-mono text-sm text-[var(--color-muted)]">
           {links.map((l) => (
             <Link key={l.href} href={l.href} className="hover:text-[var(--color-text)] transition">
               {l.label}
@@ -34,14 +36,14 @@ export default function Nav() {
 
         <button
           onClick={() => setOpen(!open)}
-          className="sm:hidden font-mono text-sm text-[var(--color-text)] border border-[var(--color-surface)] rounded-md px-3 py-1"
+          className="lg:hidden font-mono text-sm text-[var(--color-text)] border border-[var(--color-surface)] rounded-md px-3 py-1"
         >
           {open ? "Close" : "Menu"}
         </button>
       </div>
 
       {open && (
-        <nav className="sm:hidden flex flex-col gap-4 mt-6 font-mono text-sm text-[var(--color-muted)]">
+        <nav className="lg:hidden flex flex-col gap-4 mt-6 font-mono text-sm text-[var(--color-muted)]">
           {links.map((l) => (
             <Link
               key={l.href}

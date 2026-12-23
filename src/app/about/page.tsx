@@ -1,30 +1,10 @@
-export default function About() {
-  return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
-      <h1 className="font-display text-4xl mb-8">About this site</h1>
-
-      <p className="text-lg text-[var(--color-muted)] mb-6">
-        Midnight already has excellent official resources — full developer
-        docs, a certification-focused Academy, and hands-on Zealy Quests.
-        This site isn&apos;t trying to replace any of that.
-      </p>
-
-      <p className="text-lg text-[var(--color-muted)] mb-6">
-        It exists to cover the gap between reading documentation and
-        actually building something: the real errors people hit, the
-        step-by-step first project, and worked examples that go slower
-        than official docs usually can.
-      </p>
-
-      <p className="text-lg text-[var(--color-muted)] mb-6">
-        Every lesson here is written while actually building the thing
-        it teaches — mistakes, dead ends, and fixes included, not
-        edited out.
-      </p>
-
-      <p className="font-mono text-sm text-[var(--color-muted)] mt-12">
-        status: early build, modules added as they&apos;re completed.
-      </p>
-    </main>
-  );
-}
+import Link from "next/link";
+export default function About(){return <main className="academy-pattern px-8 md:px-24 py-16"><div className="max-w-2xl">
+<p className="font-mono text-sm tracking-widest uppercase text-[var(--color-verified)] mb-6">About</p>
+<h1 className="font-display text-5xl leading-tight mb-8">Docs tell you what. This shows you <span className="redact" tabIndex={0}>how</span>.</h1>
+<p className="text-lg text-[var(--color-muted)] mb-6">Midnight has excellent official resources. Developers still stall between reading documentation and building something real: setup errors, private state, witnesses, deployment. Midnight Academy covers that gap — 16 modules and 9 guided projects, written while actually building each thing, mistakes and fixes included.</p>
+<p className="text-lg text-[var(--color-muted)] mb-6">It is built by <strong className="text-[var(--color-text)]">Nwafor Obinna Balor</strong>, Nightforce Charlie, based in Nigeria, for developers across West Africa — and for anyone who learns by building. The mission is a funnel that works: learn here, build at a developer event, keep going in a cohort, ship a capstone.</p>
+<p className="text-lg text-[var(--color-muted)] mb-10">Beginner, Builder and Advanced paths take you from first setup to a full-stack confidential dApp you can demo.</p>
+<div className="flex flex-wrap gap-4 mb-12"><Link href="/curriculum/what-is-midnight" className="bg-[var(--color-verified)] text-[var(--color-bg)] px-6 py-3 rounded-md font-medium">Start Module 01</Link><Link href="/events" className="border border-[var(--color-muted)] px-6 py-3 rounded-md font-medium">Developer events</Link><Link href="/partner" className="border border-[var(--color-muted)] px-6 py-3 rounded-md font-medium">Partner / fund</Link></div>
+<p className="text-sm text-[var(--color-muted)] border-t border-[var(--color-surface)] pt-6">Independent community academy by a Nightforce Charlie. Not affiliated with Midnight Foundation or the official Midnight Academy.</p>
+</div></main>}
