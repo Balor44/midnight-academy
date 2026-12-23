@@ -4,6 +4,17 @@ const modules = [
   { number: "03", title: "Development Environment", status: "read", href: "/curriculum/development-environment" },
   { number: "04", title: "Your First Project", status: "read", href: "/curriculum/your-first-project" },
   { number: "05", title: "Folder Structure", status: "read", href: "/curriculum/folder-structure" },
+  { number: "06", title: "Compact in Depth", status: "read", href: "/curriculum/compact-in-depth" },
+  { number: "07", title: "Private State and Witnesses", status: "read", href: "/curriculum/private-state-witnesses" },
+  { number: "08", title: "Commitments: Hiding a Value", status: "read", href: "/curriculum/commitments" },
+  { number: "09", title: "NIGHT, DUST and Fees", status: "read", href: "/curriculum/night-dust-fees" },
+  { number: "10", title: "Testing Your Contracts", status: "read", href: "/curriculum/testing-contracts" },
+  { number: "11", title: "The Proof Server and Debugging", status: "read", href: "/curriculum/proof-server-debugging" },
+  { number: "12", title: "Wallets and the SDK", status: "read", href: "/curriculum/wallets-and-sdk" },
+  { number: "13", title: "Networks and Deployment", status: "read", href: "/curriculum/networks-and-deployment" },
+  { number: "14", title: "Shielded vs Unshielded Tokens", status: "read", href: "/curriculum/shielded-vs-unshielded" },
+  { number: "15", title: "Your First Full-Stack DApp", status: "read", href: "/curriculum/full-stack-dapps" },
+  { number: "16", title: "DUST Sponsorship", status: "read", href: "/curriculum/dust-sponsorship" },
 ];
 
 export default function Curriculum() {
