@@ -25,6 +25,11 @@ export default function Curriculum() {
         Follow these in order. Each one builds on the last.
       </p>
 
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12">
+        <div className="border border-[var(--color-surface)] rounded-lg p-5"><p className="font-mono text-sm text-[var(--color-verified)]">Beginner · 01–05</p><p className="text-sm text-[var(--color-muted)] mt-2">Outcome: environment running, first project built.</p></div>
+        <div className="border border-[var(--color-surface)] rounded-lg p-5"><p className="font-mono text-sm text-[var(--color-verified)]">Builder · 06–13</p><p className="text-sm text-[var(--color-muted)] mt-2">Outcome: private state, commitments, testing and deployment.</p></div>
+        <div className="border border-[var(--color-surface)] rounded-lg p-5"><p className="font-mono text-sm text-[var(--color-verified)]">Advanced · 14–16</p><p className="text-sm text-[var(--color-muted)] mt-2">Outcome: full-stack confidential dApp, ready to demo.</p></div>
+      </div>
       <ul className="flex flex-col">
         {modules.map((m) => {
           const row = (
