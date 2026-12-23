@@ -1,11 +1,15 @@
 import Link from "next/link";
 
 const projects = [
-  { number: "01", title: "Counter", concept: "State & deployment", status: "read", href: "/projects/counter" },
-  { number: "02", title: "Todo App", concept: "CRUD & storage", status: "read", href: "/projects/todo" },
-  { number: "03", title: "Private Voting", concept: "Private votes, verification", status: "read", href: "/projects/voting" },
-  { number: "04", title: "Messaging", concept: "Encrypted communication", status: "read", href: "/projects/messaging" },
-  { number: "05", title: "Identity", concept: "Selective disclosure", status: "read", href: "/projects/identity" },
+  { number: "01", title: "Counter", concept: "Public ledger state & circuits", status: "read", href: "/projects/counter" },
+  { number: "02", title: "PIN Door", concept: "Witnesses & private state", status: "read", href: "/projects/pin-door" },
+  { number: "03", title: "Sealed Prediction", concept: "Commitments", status: "read", href: "/projects/sealed-prediction" },
+  { number: "04", title: "Pseudonymous Board", concept: "Identity without revealing who you are", status: "read", href: "/projects/pseudonymous-board" },
+  { number: "05", title: "Over-18 Check", concept: "Selective disclosure with a trusted issuer", status: "read", href: "/projects/over-18-check" },
+  { number: "06", title: "Todo App", concept: "CRUD & storage", status: "read", href: "/projects/todo" },
+  { number: "07", title: "Private Voting", concept: "Private votes, verification", status: "read", href: "/projects/voting" },
+  { number: "08", title: "Messaging", concept: "Encrypted communication", status: "read", href: "/projects/messaging" },
+  { number: "09", title: "Identity", concept: "Selective disclosure", status: "read", href: "/projects/identity" },
 ];
 
 export default function Projects() {

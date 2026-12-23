@@ -53,14 +53,14 @@ export default function Home() {
             <span className="font-mono text-[var(--color-accent)] text-sm">01</span>
             <h3 className="text-lg mt-2 mb-2">Learn the fundamentals</h3>
             <p className="text-[var(--color-muted)] text-sm">
-              Five modules, zero assumptions. What Midnight is, how blockchains work, and a real environment setup, errors included.
+              Sixteen modules, zero assumptions. What Midnight is, how blockchains work, and a real environment setup, errors included.
             </p>
           </div>
           <div>
             <span className="font-mono text-[var(--color-accent)] text-sm">02</span>
             <h3 className="text-lg mt-2 mb-2">Build real contracts</h3>
             <p className="text-[var(--color-muted)] text-sm">
-              Five guided projects, each teaching one new idea, from a simple counter to selective-disclosure identity checks.
+              Nine guided projects, each teaching one new idea, from a simple counter to selective-disclosure identity checks.
             </p>
           </div>
           <div>
@@ -81,11 +81,11 @@ export default function Home() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           <Link href="/curriculum" className="block border border-[var(--color-surface)] rounded-lg p-6 hover:border-[var(--color-accent)] transition">
             <h3 className="text-lg mb-2">Curriculum</h3>
-            <p className="text-[var(--color-muted)] text-sm">Five modules from zero to a deployed contract.</p>
+            <p className="text-[var(--color-muted)] text-sm">Sixteen modules from zero to a deployed contract.</p>
           </Link>
           <Link href="/projects" className="block border border-[var(--color-surface)] rounded-lg p-6 hover:border-[var(--color-accent)] transition">
             <h3 className="text-lg mb-2">Projects</h3>
-            <p className="text-[var(--color-muted)] text-sm">Five guided builds, each teaching one new concept.</p>
+            <p className="text-[var(--color-muted)] text-sm">Nine guided builds, each teaching one new concept.</p>
           </Link>
           <Link href="/glossary" className="block border border-[var(--color-surface)] rounded-lg p-6 hover:border-[var(--color-accent)] transition">
             <h3 className="text-lg mb-2">Glossary</h3>
