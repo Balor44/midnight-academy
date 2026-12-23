@@ -57,7 +57,7 @@ export circuit reveal(prediction: Uint<64>): [] {
       <h2 className="font-display text-2xl mt-12 mb-4">The witnesses (the part people get wrong)</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
-        The salt must be <strong className="text-[var(--color-text)]">random, secret, and the same every time you ask for it</strong>. Generate it once, store it in <span className="redact">private</span> state, and return the stored copy:
+        The salt must be <strong className="text-[var(--color-text)]">random, secret, and the same every time you ask for it</strong>. Generate it once, store it in <span className="redact" tabIndex={0}>private</span> state, and return the stored copy:
       </p>
 
       <pre className="font-mono text-xs bg-[var(--color-surface)] p-4 rounded-md overflow-x-auto mb-6 leading-relaxed"><code>{`type PredictionState = { readonly key: Uint8Array; readonly salt?: Uint8Array };

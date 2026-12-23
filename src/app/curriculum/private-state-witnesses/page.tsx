@@ -20,7 +20,7 @@ export default function PrivateStateWitnesses() {
 
       <h2 className="font-display text-2xl mt-12 mb-4">The three places data can live</h2>
 
-      <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">Public state (ledger):</strong> on-chain, readable by everyone.</li><li><strong className="text-[var(--color-text)]">Private state:</strong> kept on the user&apos;s device by your DApp. You define its shape in TypeScript.</li><li><strong className="text-[var(--color-text)]">Witness:</strong> a function that reads <span className="redact">private</span> state and gives the circuit a value while it runs locally. The network verifies the proof and never sees the value.</li></ul>
+      <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">Public state (ledger):</strong> on-chain, readable by everyone.</li><li><strong className="text-[var(--color-text)]">Private state:</strong> kept on the user&apos;s device by your DApp. You define its shape in TypeScript.</li><li><strong className="text-[var(--color-text)]">Witness:</strong> a function that reads <span className="redact" tabIndex={0}>private</span> state and gives the circuit a value while it runs locally. The network verifies the proof and never sees the value.</li></ul>
 
       <p className="text-[var(--color-muted)] mb-6">
         One more rule: a witness value arrives untrusted. If your contract depends on something being true about it, the circuit must <code className="font-mono text-sm text-[var(--color-text)]">{"assert"}</code> it.

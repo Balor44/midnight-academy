@@ -19,7 +19,7 @@ export default function PinDoor() {
       </p>
 
       <p className="text-[var(--color-muted)] mb-6">
-        <strong className="text-[var(--color-text)]">New idea:</strong> witnesses and <span className="redact">private</span> state. <strong className="text-[var(--color-text)]">Before you start:</strong> Modules 06, 07 and 10.
+        <strong className="text-[var(--color-text)]">New idea:</strong> witnesses and <span className="redact" tabIndex={0}>private</span> state. <strong className="text-[var(--color-text)]">Before you start:</strong> Modules 06, 07 and 10.
       </p>
 
       <h2 className="font-display text-2xl mt-12 mb-4">The contract</h2>

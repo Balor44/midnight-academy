@@ -15,7 +15,7 @@ export default function DustSponsorship() {
       <h1 className="font-display text-4xl mb-10">DUST Sponsorship</h1>
 
       <p className="text-[var(--color-muted)] mb-8">
-        A new user opens your DApp and wants to try it. They have no NIGHT and no DUST, so their first transaction fails. <strong className="text-[var(--color-text)]">DUST sponsorship</strong> fixes that: you pay the fee on their behalf.
+        A new user opens your DApp and wants to try it. They have no NIGHT and no DUST, so their first transaction fails. <strong className="text-[var(--color-text)]">DUST sponsorship</strong> fixes that: you pay the fee <span className="redact" tabIndex={0}>on their behalf</span>.
       </p>
 
       {/* **Author note:** I haven't read the sponsorship guide itself. This module is the concept, built from the DUST docs. Add the step-by-step code from docs.midnight.network/guides/dust-sponsorship after you've run it. [VERIFY] */}

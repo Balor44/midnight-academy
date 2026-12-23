@@ -35,7 +35,7 @@ export circuit increment(): [] {
 }`}</code></pre>
 
       <p className="text-[var(--color-muted)] mb-6">
-        <code className="font-mono text-sm text-[var(--color-text)]">{"round"}</code> is public: anyone can read it. <code className="font-mono text-sm text-[var(--color-text)]">{"increment"}</code> is the only way to change it. There are no <span className="redact">private</span> inputs here, so there&apos;s nothing to <code className="font-mono text-sm text-[var(--color-text)]">{"disclose()"}</code>.
+        <code className="font-mono text-sm text-[var(--color-text)]">{"round"}</code> is public: anyone can read it. <code className="font-mono text-sm text-[var(--color-text)]">{"increment"}</code> is the only way to change it. There are no <span className="redact" tabIndex={0}>private</span> inputs here, so there&apos;s nothing to <code className="font-mono text-sm text-[var(--color-text)]">{"disclose()"}</code>.
       </p>
 
       <h2 className="font-display text-2xl mt-12 mb-4">Compile and test</h2>

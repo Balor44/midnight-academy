@@ -15,7 +15,7 @@ export default function PseudonymousBoard() {
       <h1 className="font-display text-4xl mb-10">Pseudonymous Board</h1>
 
       <p className="text-[var(--color-muted)] mb-8">
-        A message board where nobody posts under a wallet address or a real name. Each person has a stable pseudonym derived from a secret key, so their posts link together but never to who they are.
+        A message board where nobody posts under a wallet address or a real name. Each person has a stable pseudonym derived from a <span className="redact" tabIndex={0}>secret key</span>, so their posts link together but never to who they are.
       </p>
 
       <p className="text-[var(--color-muted)] mb-6">

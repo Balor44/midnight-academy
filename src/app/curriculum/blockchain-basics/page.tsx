@@ -43,9 +43,9 @@ export default function BlockchainBasics() {
       <h2 className="font-display text-2xl mt-12 mb-4">The concept to remember</h2>
       <p className="text-[var(--color-muted)] mb-6">
         Every other chain has one kind of state: public. A Midnight
-        contract can hold three — <span className="redact">ledger</span>{" "}
-        (public, on-chain), <span className="redact">private</span> (stays
-        on the user&apos;s machine), and <span className="redact">witness</span>{" "}
+        contract can hold three — <span className="redact" tabIndex={0}>ledger</span>{" "}
+        (public, on-chain), <span className="redact" tabIndex={0}>private</span> (stays
+        on the user&apos;s machine), and <span className="redact" tabIndex={0}>witness</span>{" "}
         (private evidence that justifies a state change, without the
         evidence itself being recorded). Nearly every Midnight-specific bug
         you&apos;ll hit later traces back to mixing these up.

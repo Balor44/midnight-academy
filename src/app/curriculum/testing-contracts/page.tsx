@@ -15,7 +15,7 @@ export default function TestingContracts() {
       <h1 className="font-display text-4xl mb-10">Testing Your Contracts</h1>
 
       <p className="text-[var(--color-muted)] mb-8">
-        You proved in Module 04 that a deploy works. This module teaches you to test the rules themselves: that a wrong PIN is rejected, that a mismatched reveal fails, that a value you meant to keep <span className="redact">private</span> stays private.
+        You proved in Module 04 that a deploy works. This module teaches you to test the rules themselves: that a wrong PIN is rejected, that a mismatched reveal fails, that a value you meant to keep <span className="redact" tabIndex={0}>private</span> stays private.
       </p>
 
       <h2 className="font-display text-2xl mt-12 mb-4">Two levels of testing</h2>

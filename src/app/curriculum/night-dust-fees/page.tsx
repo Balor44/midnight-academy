@@ -20,7 +20,7 @@ export default function NightDustFees() {
 
       <h2 className="font-display text-2xl mt-12 mb-4">The two-part model</h2>
 
-      <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">NIGHT</strong> is the native token. You hold it, and it&apos;s unshielded (public).</li><li><strong className="text-[var(--color-text)]">DUST</strong> is the fee resource. It&apos;s <span className="redact">shielded</span>, it <strong className="text-[var(--color-text)]">cannot be transferred</strong>, and it has no other use.</li></ul>
+      <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">NIGHT</strong> is the native token. You hold it, and it&apos;s unshielded (public).</li><li><strong className="text-[var(--color-text)]">DUST</strong> is the fee resource. It&apos;s <span className="redact" tabIndex={0}>shielded</span>, it <strong className="text-[var(--color-text)]">cannot be transferred</strong>, and it has no other use.</li></ul>
 
       <p className="text-[var(--color-muted)] mb-6">
         Holding NIGHT <strong className="text-[var(--color-text)]">generates</strong> DUST over time, like a battery charging. You pay fees by spending that DUST.

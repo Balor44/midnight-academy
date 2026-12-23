@@ -38,7 +38,7 @@ export default function FullStackDapps() {
       <h2 className="font-display text-2xl mt-12 mb-4">Connecting the wallet</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
-        In the browser, your app doesn&apos;t hold keys. It asks the user&apos;s wallet to connect through the <strong className="text-[var(--color-text)]">DApp Connector API</strong>, then builds the Midnight.js providers from that connected wallet. From there your app can deploy, call circuits and read <span className="redact">private</span> state. Midnight&apos;s docs have separate guides for a React connector, a Next.js connector, and a full browser DApp.
+        In the browser, your app doesn&apos;t hold keys. It asks the user&apos;s wallet to connect through the <strong className="text-[var(--color-text)]">DApp Connector API</strong>, then builds the Midnight.js providers from that connected wallet. From there your app can deploy, call circuits and read <span className="redact" tabIndex={0}>private</span> state. Midnight&apos;s docs have separate guides for a React connector, a Next.js connector, and a full browser DApp.
       </p>
 
       <h2 className="font-display text-2xl mt-12 mb-4">Three things that trip people up</h2>
