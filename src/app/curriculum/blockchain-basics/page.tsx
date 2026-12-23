@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function BlockchainBasics() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/curriculum" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to curriculum
       </Link>
@@ -17,14 +17,14 @@ export default function BlockchainBasics() {
         it&apos;s written for readers who have never touched a blockchain.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Wallets</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Wallets</h2>
       <p className="text-[var(--color-muted)] mb-6">
         A wallet is a keypair: a private key that proves it&apos;s you, and
         a public address safe to share. Your wallet is your identity and
         your signature — not a place money is literally &quot;stored.&quot;
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Transactions</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Transactions</h2>
       <p className="text-[var(--color-muted)] mb-6">
         A signed instruction — move this, call this contract, update this
         state. On most chains, transaction contents are fully public. On
@@ -32,7 +32,7 @@ export default function BlockchainBasics() {
         without revealing the private inputs behind it.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Blocks &amp; validators</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Blocks &amp; validators</h2>
       <p className="text-[var(--color-muted)] mb-6">
         Transactions bundle into blocks, each referencing the one before
         it. Midnight uses AURA to decide which validator produces each
@@ -40,7 +40,7 @@ export default function BlockchainBasics() {
         blocks can&apos;t be reverted.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The concept to remember</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The concept to remember</h2>
       <p className="text-[var(--color-muted)] mb-6">
         Every other chain has one kind of state: public. A Midnight
         contract can hold three — <span className="redact">ledger</span>{" "}

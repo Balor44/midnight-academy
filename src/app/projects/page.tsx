@@ -14,7 +14,7 @@ const projects = [
 
 export default function Projects() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-3xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-3xl">
       <h1 className="font-display text-4xl mb-4">Mini Projects</h1>
       <p className="text-[var(--color-muted)] mb-12">
         Each project introduces exactly one new idea, building on the fundamentals from the Curriculum.

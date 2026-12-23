@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function FolderStructure() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/curriculum" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to curriculum
       </Link>
@@ -16,7 +16,7 @@ export default function FolderStructure() {
         for is what lets you debug confidently instead of guessing.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Your project, top level</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Your project, top level</h2>
       <pre className="font-mono text-xs bg-[var(--color-surface)] p-4 rounded-md overflow-x-auto mb-6 leading-relaxed">
         example-hello-world/{"\n"}
         ├── contracts/{"\n"}
@@ -27,13 +27,13 @@ export default function FolderStructure() {
         └── package.json
       </pre>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">contracts/hello-world.compact</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">contracts/hello-world.compact</h2>
       <p className="text-[var(--color-muted)] mb-6">
         The one file you actually hand-wrote. Everything else in this
         module is generated from it or supports it.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">contracts/managed/</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">contracts/managed/</h2>
       <p className="text-[var(--color-muted)] mb-4">
         Created the moment you ran <code className="font-mono text-[var(--color-verified)]">compact compile</code>.
         This is the compiler&apos;s output, not something you edit by hand:
@@ -60,7 +60,7 @@ export default function FolderStructure() {
         </li>
       </ul>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">src/</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">src/</h2>
       <p className="text-[var(--color-muted)] mb-6">
         The JavaScript/TypeScript side — code that actually talks to your
         deployed contract: deployment scripts, wallet setup, and (in this
@@ -69,7 +69,7 @@ export default function FolderStructure() {
         in Module 04.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">docker-compose.yml</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">docker-compose.yml</h2>
       <p className="text-[var(--color-muted)] mb-6">
         Defines the three containers <code className="font-mono">yarn env:up</code> started
         for you: the local node, the indexer, and the proof server. If a
@@ -77,7 +77,7 @@ export default function FolderStructure() {
         healthy here is the first thing to try.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">package.json</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">package.json</h2>
       <p className="text-[var(--color-muted)] mb-6">
         The usual Node project manifest — but pay attention to its{" "}
         <code className="font-mono">scripts</code> section specifically. That&apos;s
@@ -87,7 +87,7 @@ export default function FolderStructure() {
         before searching online.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The rule of thumb</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The rule of thumb</h2>
       <p className="text-[var(--color-muted)] mb-10">
         If you wrote it by hand, it&apos;s source. If a tool generated it,
         it&apos;s an artifact — safe to delete and regenerate, and generally

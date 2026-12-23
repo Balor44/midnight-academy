@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Counter() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/projects" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to projects
       </Link>
@@ -22,9 +22,9 @@ export default function Counter() {
         <strong className="text-[var(--color-text)]">New idea:</strong> public ledger state and circuits. <strong className="text-[var(--color-text)]">Before you start:</strong> Modules 04 to 06.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The contract</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The contract</h2>
 
-      <pre className="bg-[var(--color-surface)] rounded p-4 mb-6 overflow-x-auto font-mono text-sm"><code>{`pragma language_version 0.28;
+      <pre className="font-mono text-xs bg-[var(--color-surface)] p-4 rounded-md overflow-x-auto mb-6 leading-relaxed"><code>{`pragma language_version 0.28;
 
 import CompactStandardLibrary;
 
@@ -35,12 +35,12 @@ export circuit increment(): [] {
 }`}</code></pre>
 
       <p className="text-[var(--color-muted)] mb-6">
-        <code className="font-mono text-sm text-[var(--color-text)]">{"round"}</code> is public: anyone can read it. <code className="font-mono text-sm text-[var(--color-text)]">{"increment"}</code> is the only way to change it. There are no private inputs here, so there&apos;s nothing to <code className="font-mono text-sm text-[var(--color-text)]">{"disclose()"}</code>.
+        <code className="font-mono text-sm text-[var(--color-text)]">{"round"}</code> is public: anyone can read it. <code className="font-mono text-sm text-[var(--color-text)]">{"increment"}</code> is the only way to change it. There are no <span className="redact">private</span> inputs here, so there&apos;s nothing to <code className="font-mono text-sm text-[var(--color-text)]">{"disclose()"}</code>.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Compile and test</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Compile and test</h2>
 
-      <pre className="bg-[var(--color-surface)] rounded p-4 mb-6 overflow-x-auto font-mono text-sm"><code>{`compact compile contracts/counter.compact contracts/managed/counter`}</code></pre>
+      <pre className="font-mono text-xs bg-[var(--color-surface)] p-4 rounded-md overflow-x-auto mb-6 leading-relaxed"><code>{`compact compile contracts/counter.compact contracts/managed/counter`}</code></pre>
 
       <p className="text-[var(--color-muted)] mb-6">
         Write three tests, using the test setup from Module 10:
@@ -48,11 +48,11 @@ export circuit increment(): [] {
 
       <ol className="list-decimal pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">Deploy:</strong> read <code className="font-mono text-sm text-[var(--color-text)]">{"round"}</code> afterwards. It should be <code className="font-mono text-sm text-[var(--color-text)]">{"0"}</code>.</li><li><strong className="text-[var(--color-text)]">Call <code className="font-mono text-sm text-[var(--color-text)]">{"increment"}</code> once:</strong> <code className="font-mono text-sm text-[var(--color-text)]">{"round"}</code> should be <code className="font-mono text-sm text-[var(--color-text)]">{"1"}</code>.</li><li><strong className="text-[var(--color-text)]">Call it twice more:</strong> <code className="font-mono text-sm text-[var(--color-text)]">{"round"}</code> should be <code className="font-mono text-sm text-[var(--color-text)]">{"3"}</code>.</li></ol>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Make it yours</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Make it yours</h2>
 
       <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li>Add a <code className="font-mono text-sm text-[var(--color-text)]">{"decrement"}</code> circuit. What should happen at zero? Add an <code className="font-mono text-sm text-[var(--color-text)]">{"assert"}</code> and test the failure message.</li><li>Add a constructor that takes a starting value.</li></ul>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">What you learned</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">What you learned</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
         State lives on-chain and is read-only from TypeScript. You change it only by calling circuits, and each call is a transaction that costs a fee in DUST.
