@@ -24,7 +24,7 @@ export default function WhatIsMidnight() {
 
       <p className="text-[var(--color-muted)] mb-6">
         Midnight&apos;s bet: privacy doesn&apos;t have to be all-or-nothing.
-        Its core idea is <span className="redact">programmable privacy</span>
+        Its core idea is <span className="redact" tabIndex={0}>programmable privacy</span>
         {" "}— a developer decides, field by field, what&apos;s public and
         what&apos;s shielded, using zero-knowledge proofs so the network can
         still verify a claim is true without seeing the data behind it.

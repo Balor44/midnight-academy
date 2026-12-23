@@ -15,7 +15,7 @@ export default function Over18Check() {
       <h1 className="font-display text-4xl mb-10">Over-18 Check</h1>
 
       <p className="text-[var(--color-muted)] mb-8">
-        Prove you&apos;re an adult without showing your birth year. This is selective disclosure, the idea this whole chain is built around.
+        Prove you&apos;re an adult without showing your birth year. This is <span className="redact" tabIndex={0}>selective disclosure</span>, the idea this whole chain is built around.
       </p>
 
       <p className="text-[var(--color-muted)] mb-6">

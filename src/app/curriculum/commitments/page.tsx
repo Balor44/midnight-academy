@@ -15,7 +15,7 @@ export default function Commitments() {
       <h1 className="font-display text-4xl mb-10">Commitments: Hiding a Value</h1>
 
       <p className="text-[var(--color-muted)] mb-8">
-        Sometimes you need the chain to hold something without revealing it, then reveal it later: a sealed bid, a prediction, a vote. A <strong className="text-[var(--color-text)]">commitment</strong> locks in a value now and lets you prove later what it was.
+        Sometimes you need the chain to hold something without <span className="redact" tabIndex={0}>revealing</span> it, then reveal it later: a sealed bid, a prediction, a vote. A <strong className="text-[var(--color-text)]">commitment</strong> locks in a value now and lets you prove later what it was.
       </p>
 
       <h2 className="font-display text-2xl mt-12 mb-4">Why not just hash it?</h2>

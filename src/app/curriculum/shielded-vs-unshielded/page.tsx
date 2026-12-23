@@ -22,7 +22,7 @@ export default function ShieldedVsUnshielded() {
 
       <h2 className="font-display text-2xl mt-12 mb-4">The difference</h2>
 
-      <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">Unshielded</strong> tokens move in public. Anyone can see who sent what to whom, like a normal blockchain. <strong className="text-[var(--color-text)]">NIGHT</strong> is unshielded.</li><li><strong className="text-[var(--color-text)]">Shielded</strong> tokens move privately. The network can verify a payment is valid without learning the amounts or parties. <strong className="text-[var(--color-text)]">DUST</strong>, the fee resource, is <span className="redact">shielded</span>.</li></ul>
+      <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">Unshielded</strong> tokens move in public. Anyone can see who sent what to whom, like a normal blockchain. <strong className="text-[var(--color-text)]">NIGHT</strong> is unshielded.</li><li><strong className="text-[var(--color-text)]">Shielded</strong> tokens move privately. The network can verify a payment is valid without learning the amounts or parties. <strong className="text-[var(--color-text)]">DUST</strong>, the fee resource, is <span className="redact" tabIndex={0}>shielded</span>.</li></ul>
 
       <h2 className="font-display text-2xl mt-12 mb-4">The privacy trap</h2>
 

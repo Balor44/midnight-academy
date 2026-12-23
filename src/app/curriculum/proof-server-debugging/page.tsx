@@ -15,7 +15,7 @@ export default function ProofServerDebugging() {
       <h1 className="font-display text-4xl mb-10">The Proof Server and Debugging</h1>
 
       <p className="text-[var(--color-muted)] mb-8">
-        The proof server is the part that turns your <span className="redact">private</span> inputs into a zero-knowledge proof. Understanding it explains most of the strange errors you&apos;ll meet.
+        The proof server is the part that turns your <span className="redact" tabIndex={0}>private</span> inputs into a zero-knowledge proof. Understanding it explains most of the strange errors you&apos;ll meet.
       </p>
 
       <h2 className="font-display text-2xl mt-12 mb-4">What it does</h2>

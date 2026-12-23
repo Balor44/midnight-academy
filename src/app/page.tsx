@@ -11,9 +11,9 @@ export default function Home() {
         </p>
 
         <h1 className="font-display text-5xl md:text-7xl leading-tight mb-8">
-          Learn to build <span className="redact">confidential</span> apps
+          Learn to build <span className="redact" tabIndex={0}>confidential</span> apps
           <br />
-          on a <span className="redact">public</span> blockchain.
+          on a <span className="redact" tabIndex={0}>public</span> blockchain.
         </h1>
 
         <p className="text-lg text-[var(--color-muted)] max-w-xl mb-10">
