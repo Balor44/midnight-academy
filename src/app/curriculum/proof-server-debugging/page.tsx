@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function ProofServerDebugging() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/curriculum" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to curriculum
       </Link>
@@ -15,10 +15,10 @@ export default function ProofServerDebugging() {
       <h1 className="font-display text-4xl mb-10">The Proof Server and Debugging</h1>
 
       <p className="text-[var(--color-muted)] mb-8">
-        The proof server is the part that turns your private inputs into a zero-knowledge proof. Understanding it explains most of the strange errors you&apos;ll meet.
+        The proof server is the part that turns your <span className="redact">private</span> inputs into a zero-knowledge proof. Understanding it explains most of the strange errors you&apos;ll meet.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">What it does</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">What it does</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
         When you call a circuit, your machine runs it locally, then hands the inputs to the <strong className="text-[var(--color-text)]">proof server</strong>, which generates the proof. The network gets the proof and the public values. It never gets your private data.
@@ -28,15 +28,15 @@ export default function ProofServerDebugging() {
         That also means <strong className="text-[var(--color-text)]">the proof server sees your private inputs</strong> while it works. So run it on a machine you control. Midnight&apos;s docs advise against remote proving for exactly this reason.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Running one</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Running one</h2>
 
-      <pre className="bg-[var(--color-surface)] rounded p-4 mb-6 overflow-x-auto font-mono text-sm"><code>{`docker run -p 6300:6300 midnightntwrk/proof-server:9.0.2 midnight-proof-server -v`}</code></pre>
+      <pre className="font-mono text-xs bg-[var(--color-surface)] p-4 rounded-md overflow-x-auto mb-6 leading-relaxed"><code>{`docker run -p 6300:6300 midnightntwrk/proof-server:9.0.2 midnight-proof-server -v`}</code></pre>
 
       <p className="text-[var(--color-muted)] mb-6">
         Port 6300 is the usual one. Use the version listed for your network in the compatibility matrix (9.0.2 for ledger 9 at the time of writing). The local devnet from Module 04 starts one for you.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Where errors come from</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Where errors come from</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
         Errors fall into three stages. Knowing which stage you&apos;re in tells you where to look.
@@ -54,7 +54,7 @@ export default function ProofServerDebugging() {
         <strong className="text-[var(--color-text)]">3. Proving and submitting.</strong> The proof server or the node rejects it. These look scarier.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">A quick field guide</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">A quick field guide</h2>
 
       <div className="border-l-2 border-[var(--color-accent)] pl-4 my-6">
         <p className="font-mono text-sm text-[var(--color-accent)] mb-1">Snag: &quot;Failed to connect to Proof Server: Transport error&quot;</p>
@@ -76,7 +76,7 @@ export default function ProofServerDebugging() {
         <p className="text-[var(--color-muted)]">Compiler, runtime, Midnight.js and proof server versions must be a matched set. Use the compatibility matrix, and don&apos;t mix versions from different tutorials.</p>
       </div>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">A debugging order that works</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">A debugging order that works</h2>
 
       <ol className="list-decimal pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li>Does it <strong className="text-[var(--color-text)]">compile</strong>? Fix disclosure errors first.</li><li>Does it <strong className="text-[var(--color-text)]">pass locally</strong> (Module 10&apos;s fast tests)? If not, your logic is wrong, not the network.</li><li>Is the <strong className="text-[var(--color-text)]">proof server</strong> up, with the right version and port?</li><li>Is the <strong className="text-[var(--color-text)]">wallet</strong> synced and funded with DUST?</li><li>Only then suspect the node.</li></ol>
 

@@ -32,7 +32,14 @@ body {
   transition: color 0.4s ease, background 0.4s ease;
 }
 
-.redact:hover {
+.redact:hover,
+.redact:active,
+.redact:focus {
   color: var(--color-verified);
   background: transparent;
+}
+.academy-pattern {
+  background-image: url('/pattern-redact.svg');
+  background-repeat: repeat;
+  min-height: 100vh;
 }

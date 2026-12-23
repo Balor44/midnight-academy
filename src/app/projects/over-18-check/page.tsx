@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Over18Check() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/projects" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to projects
       </Link>
@@ -22,7 +22,7 @@ export default function Over18Check() {
         <strong className="text-[var(--color-text)]">New idea:</strong> selective disclosure with a trusted issuer. <strong className="text-[var(--color-text)]">Before you start:</strong> Modules 07 to 10, and Projects 02 to 04.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The problem with doing it naively</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The problem with doing it naively</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
         If a user just types their own birth year into a witness, they can lie. A proof that &quot;my claimed year is early enough&quot; proves nothing about the truth. So this project has two roles:
@@ -30,9 +30,9 @@ export default function Over18Check() {
 
       <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">The issuer</strong> (a trusted authority) records a <strong className="text-[var(--color-text)]">commitment</strong> to each person&apos;s birth year.</li><li><strong className="text-[var(--color-text)]">The user</strong> later proves, inside a circuit, that the committed year makes them an adult, <strong className="text-[var(--color-text)]">without revealing the year</strong>.</li></ul>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The contract</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The contract</h2>
 
-      <pre className="bg-[var(--color-surface)] rounded p-4 mb-6 overflow-x-auto font-mono text-sm"><code>{`pragma language_version 0.28;
+      <pre className="font-mono text-xs bg-[var(--color-surface)] p-4 rounded-md overflow-x-auto mb-6 leading-relaxed"><code>{`pragma language_version 0.28;
 
 import CompactStandardLibrary;
 
@@ -75,25 +75,25 @@ export circuit proveAdult(): [] {
 
       {/* **Note:** `issue` takes the user's public ID and commitment as arguments, so the issuer computes the commitment off-chain (it knows the birth year and a salt it hands to the user). Check how your toolchain wants those `disclose()` calls placed, and compile before publishing. */}
 
-      <h2 className="font-display text-2xl mt-10 mb-3">What a verifier learns</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">What a verifier learns</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
         Anyone can read <code className="font-mono text-sm text-[var(--color-text)]">{"verifiedAdults"}</code> and see that a pseudonym passed the check. They learn <strong className="text-[var(--color-text)]">only</strong> that: not the birth year, not the exact age, not who the person is.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Tests</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Tests</h2>
 
       <ol className="list-decimal pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">Issue and prove:</strong> the issuer records a commitment for someone born in <code className="font-mono text-sm text-[var(--color-text)]">{"2000"}</code>. They call <code className="font-mono text-sm text-[var(--color-text)]">{"proveAdult"}</code> and appear in <code className="font-mono text-sm text-[var(--color-text)]">{"verifiedAdults"}</code>.</li><li><strong className="text-[var(--color-text)]">Too young:</strong> commitment for <code className="font-mono text-sm text-[var(--color-text)]">{"2015"}</code>. <code className="font-mono text-sm text-[var(--color-text)]">{"proveAdult"}</code> must fail with <code className="font-mono text-sm text-[var(--color-text)]">{"Not old enough"}</code>.</li><li><strong className="text-[var(--color-text)]">No credential:</strong> a user the issuer never recorded fails with <code className="font-mono text-sm text-[var(--color-text)]">{"No credential issued"}</code>.</li><li><strong className="text-[var(--color-text)]">Wrong issuer:</strong> a different issuer key fails with <code className="font-mono text-sm text-[var(--color-text)]">{"Not the issuer"}</code>.</li><li><strong className="text-[var(--color-text)]">Privacy check:</strong> nowhere on the ledger does the birth year appear.</li></ol>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Be honest about the limits</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Be honest about the limits</h2>
 
       <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li><strong className="text-[var(--color-text)]">Trust moved, it didn&apos;t disappear.</strong> You still trust the issuer to record true birth years. The chain proves the claim matches what the issuer recorded, not that the issuer was right.</li><li><strong className="text-[var(--color-text)]">A claim lasts.</strong> The threshold year is fixed at deployment, because this version has no trusted clock. A real system needs a plan for time.</li><li><strong className="text-[var(--color-text)]">The ID is a pseudonym.</strong> If the issuer also knows who is behind it, they can link the two.</li></ul>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Make it yours</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Make it yours</h2>
 
       <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li>Support several thresholds (13, 16, 18, 21) as separate checks.</li><li>Add expiry to credentials.</li><li>Let the issuer revoke one.</li></ul>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">What you learned</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">What you learned</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
         You can prove a fact about private data, such as &quot;old enough&quot;, without revealing the data. Combined with a trusted issuer, that&apos;s selective disclosure, and it&apos;s the model behind private identity on Midnight.

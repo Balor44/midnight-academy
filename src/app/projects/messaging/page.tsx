@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Messaging() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/projects" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to projects
       </Link>
@@ -17,14 +17,14 @@ export default function Messaging() {
         proving on-chain that something was sent?
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">What you&apos;ll learn</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">What you&apos;ll learn</h2>
       <ul className="flex flex-col gap-2 text-[var(--color-muted)] mb-10">
         <li>The difference between hiding a value from the chain and hiding it from everyone except the recipient</li>
         <li>Why a message&apos;s content should usually live in private state, not be disclosed at all</li>
         <li>Using a public counter as proof-of-activity without proof-of-content</li>
       </ul>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The contract</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The contract</h2>
       <p className="text-[var(--color-muted)] mb-4">
         Save this as{" "}
         <code className="font-mono text-[var(--color-verified)]">contracts/messaging.compact</code>:
@@ -44,7 +44,7 @@ export circuit sendMessage(): [] {
 }`}
       </pre>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The important part is what&apos;s missing</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The important part is what&apos;s missing</h2>
       <p className="text-[var(--color-muted)] mb-10">
         Look closely: <code className="font-mono text-[var(--color-verified)]">content</code>{" "}
         is read from the witness, but never disclosed anywhere. It&apos;s used inside the circuit and then
@@ -55,14 +55,14 @@ export circuit sendMessage(): [] {
         ever learns that a message-sending event happened, via the incremented counter, never what was said.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Where a real version goes further</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Where a real version goes further</h2>
       <p className="text-[var(--color-muted)] mb-10">
         A production messaging app would also need actual encrypted delivery to a specific recipient (so
         only they can read the content off-chain), not just &quot;nobody on-chain sees it.&quot; That&apos;s
         a real cryptography problem beyond this exercise, worth researching once this pattern feels natural.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Build it yourself</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Build it yourself</h2>
       <pre className="font-mono text-xs bg-[var(--color-surface)] p-4 rounded-md overflow-x-auto mb-6">
 {`compact compile contracts/messaging.compact contracts/managed/messaging`}
       </pre>

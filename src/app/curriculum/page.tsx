@@ -19,7 +19,7 @@ const modules = [
 
 export default function Curriculum() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-3xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-3xl">
       <h1 className="font-display text-4xl mb-4">Curriculum</h1>
       <p className="text-[var(--color-muted)] mb-12">
         Follow these in order. Each one builds on the last.

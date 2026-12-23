@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function FirstProject() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/curriculum" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to curriculum
       </Link>
@@ -17,7 +17,7 @@ export default function FirstProject() {
         the same ones, that&apos;s normal — not a sign you did something wrong.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The contract</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The contract</h2>
       <p className="text-[var(--color-muted)] mb-4">
         Clone the official starter and install dependencies:
       </p>
@@ -48,7 +48,7 @@ export default function FirstProject() {
         privacy from Module 01, made concrete.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">If you&apos;re on Windows: read this first</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">If you&apos;re on Windows: read this first</h2>
       <p className="text-[var(--color-muted)] mb-6">
         The Compact toolchain expects a Linux-like environment. On Windows,
         that means WSL2 — not plain PowerShell. Budget real time for this
@@ -104,12 +104,12 @@ export default function FirstProject() {
         </div>
       </div>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Compiling</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Compiling</h2>
       <pre className="font-mono text-xs bg-[var(--color-surface)] p-4 rounded-md overflow-x-auto mb-10">
         compact compile contracts/hello-world.compact contracts/managed/hello-world
       </pre>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Running the local devnet</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Running the local devnet</h2>
       <p className="text-[var(--color-muted)] mb-4">
         The starter repo includes a script that brings up a full local
         stack — node, indexer, and proof server together — via Docker:

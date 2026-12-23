@@ -30,7 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={'${fraunces.variable} ${inter.variable} ${jetbrainsMono.variable}'}
+        className={`${fraunces.variable} ${inter.variable} ${jetbrainsMono.variable}`}
       >
         <Nav />
         {children}

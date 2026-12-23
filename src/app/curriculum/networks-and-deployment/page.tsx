@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function NetworksAndDeployment() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/curriculum" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to curriculum
       </Link>
@@ -18,7 +18,7 @@ export default function NetworksAndDeployment() {
         You&apos;ve deployed to a local devnet. This module covers the other places your contract can live, and what changes when you leave your laptop.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The four networks</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The four networks</h2>
 
       <div className="overflow-x-auto mb-6"><table className="w-full text-left text-sm"><thead><tr><th className="font-mono text-xs uppercase tracking-widest text-[var(--color-accent)] py-2 pr-4 border-b border-[var(--color-surface)]">Network</th><th className="font-mono text-xs uppercase tracking-widest text-[var(--color-accent)] py-2 pr-4 border-b border-[var(--color-surface)]">What it&apos;s for</th></tr></thead><tbody><tr><td className="py-2 pr-4 align-top text-[var(--color-muted)] border-b border-[var(--color-surface)]"><strong className="text-[var(--color-text)]">Local</strong></td><td className="py-2 pr-4 align-top text-[var(--color-muted)] border-b border-[var(--color-surface)]">Your own devnet in Docker. Instant, free, pre-funded wallets.</td></tr><tr><td className="py-2 pr-4 align-top text-[var(--color-muted)] border-b border-[var(--color-surface)]"><strong className="text-[var(--color-text)]">Preview</strong></td><td className="py-2 pr-4 align-top text-[var(--color-muted)] border-b border-[var(--color-surface)]">A public test network, for trying things early.</td></tr><tr><td className="py-2 pr-4 align-top text-[var(--color-muted)] border-b border-[var(--color-surface)]"><strong className="text-[var(--color-text)]">Preprod</strong></td><td className="py-2 pr-4 align-top text-[var(--color-muted)] border-b border-[var(--color-surface)]">A public test network that mirrors production more closely.</td></tr><tr><td className="py-2 pr-4 align-top text-[var(--color-muted)] border-b border-[var(--color-surface)]"><strong className="text-[var(--color-text)]">Mainnet</strong></td><td className="py-2 pr-4 align-top text-[var(--color-muted)] border-b border-[var(--color-surface)]">The real network.</td></tr></tbody></table></div>
 
@@ -26,7 +26,7 @@ export default function NetworksAndDeployment() {
         As of November 2026 all three public networks run ledger 9. Each has its own endpoints for the node, indexer and proof server (you run the proof server yourself). Look them up in Midnight&apos;s environments page rather than copying from old tutorials.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Moving from local to Preprod</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Moving from local to Preprod</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
         The contract and the test code don&apos;t change. What changes:
@@ -38,13 +38,13 @@ export default function NetworksAndDeployment() {
         Your starter&apos;s scripts (a Preprod test command, plus one to start a local proof server) wrap this. [VERIFY the exact script names in your starter.]
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Test networks can be reset</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Test networks can be reset</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
         Preview was relaunched as a brand-new chain on 7 November 2026. Contracts, balances and history from the old chain were gone. If your test contract vanishes, check whether the network was reset before assuming a bug, then re-fund, re-register for DUST, recompile and redeploy.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Recompiling changes your contract&apos;s keys</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Recompiling changes your contract&apos;s keys</h2>
 
       <p className="text-[var(--color-muted)] mb-6">
         This surprises people. If you recompile a contract with a newer toolchain, its circuits get <strong className="text-[var(--color-text)]">different verifier keys</strong>, even if your source hasn&apos;t changed. The new artifacts no longer match what&apos;s already deployed, and Midnight.js will refuse to attach to it.
@@ -56,7 +56,7 @@ export default function NetworksAndDeployment() {
         Decide whether your contract should be upgradeable <strong className="text-[var(--color-text)]">before</strong> you deploy it.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Before Mainnet</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Before Mainnet</h2>
 
       <ul className="list-disc pl-6 mb-6 space-y-2 text-[var(--color-muted)]"><li>Test on Preprod with the exact versions Mainnet runs.</li><li>Never commit proving keys or seeds to a public repo.</li><li>Read Midnight&apos;s security guide: authenticating callers, validating inputs, enforcing deadlines, preventing replay.</li><li>Remember the fee is public and DUST isn&apos;t refunded (Module 09).</li></ul>
 

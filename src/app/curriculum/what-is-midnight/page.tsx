@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function WhatIsMidnight() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/curriculum" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to curriculum
       </Link>

@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Voting() {
   return (
-    <main className="px-8 md:px-24 py-16 max-w-2xl">
+    <main className="academy-pattern px-8 md:px-24 py-16 max-w-2xl">
       <Link href="/projects" className="font-mono text-sm text-[var(--color-muted)] hover:text-[var(--color-text)]">
         ← back to projects
       </Link>
@@ -16,14 +16,14 @@ export default function Voting() {
         genuinely useful: a vote that&apos;s publicly countable, but privately cast.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">What you&apos;ll learn</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">What you&apos;ll learn</h2>
       <ul className="flex flex-col gap-2 text-[var(--color-muted)] mb-10">
         <li>Separating a vote&apos;s tally (public) from a voter&apos;s choice (private)</li>
         <li>Preventing double-voting without exposing who voted for what</li>
         <li>Why the shape of your public state should reveal exactly the result, and nothing more</li>
       </ul>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The contract</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The contract</h2>
       <p className="text-[var(--color-muted)] mb-4">
         Save this as{" "}
         <code className="font-mono text-[var(--color-verified)]">contracts/voting.compact</code>:
@@ -47,7 +47,7 @@ export circuit castVote(): [] {
 }`}
       </pre>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Read this contract closely</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Read this contract closely</h2>
       <p className="text-[var(--color-muted)] mb-10">
         Notice what&apos;s <em>not</em> in <code className="font-mono text-[var(--color-verified)]">ledger</code>{" "}
         state: there&apos;s no list of who voted, and no record tying any specific voter to yes or no. Only two
@@ -56,7 +56,7 @@ export circuit castVote(): [] {
         voter, only the tally increment is disclosed.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">The honest limitation here</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">The honest limitation here</h2>
       <p className="text-[var(--color-muted)] mb-10">
         This simplified version doesn&apos;t yet prevent one wallet from calling{" "}
         <code className="font-mono text-[var(--color-verified)]">castVote()</code> multiple times. A real voting
@@ -65,7 +65,7 @@ export circuit castVote(): [] {
         problem, and a good next thing to research once this version makes sense to you.
       </p>
 
-      <h2 className="font-display text-2xl mt-10 mb-3">Build it yourself</h2>
+      <h2 className="font-display text-2xl mt-12 mb-4">Build it yourself</h2>
       <pre className="font-mono text-xs bg-[var(--color-surface)] p-4 rounded-md overflow-x-auto mb-6">
 {`compact compile contracts/voting.compact contracts/managed/voting`}
       </pre>
